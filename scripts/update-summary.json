@@ -1,17 +1,17 @@
 {
   "updated": 2,
-  "timestamp": "2026-11-29T00:03:45.651Z",
+  "timestamp": "2026-11-29T02:01:42.492Z",
   "lists": [
     {
       "filename": "easylist.txt",
       "url": "https://easylist.to/easylist/easylist.txt",
-      "hash": "8b45f4f7c3fdff93b972c9c70b6355dace77e7e4be7fd5a19cdd1ca6cba49ddf",
-      "version": "202611282358",
-      "lastModified": "2026-11-28T23:58:39.000Z",
-      "contentLastModified": "28 Nov 2026 23:58 UTC",
-      "serverLastModified": "Sat, 28 Nov 2026 23:58:39 GMT",
-      "etag": "W/\"6b0b6aaf-1ff46d\"",
-      "size": 2092956,
+      "hash": "bf2477f1305b084b30fc0197fa665567abca2aba56f6fd832f6f50e8d6dc1f09",
+      "version": "202611290157",
+      "lastModified": "2026-11-29T01:58:39.000Z",
+      "contentLastModified": "29 Nov 2026 01:57 UTC",
+      "serverLastModified": "Sun, 29 Nov 2026 01:58:39 GMT",
+      "etag": "W/\"6b0b86cf-1ff7b6\"",
+      "size": 2093797,
       "changeReason": "content hash changed and timestamp newer and ETag changed",
       "expires": "4 days (update frequency)",
       "ageHours": "0.1",
@@ -21,18 +21,18 @@
     {
       "filename": "easyprivacy.txt",
       "url": "https://easylist.to/easylist/easyprivacy.txt",
-      "hash": "0cdf2d4ce06703a9b3b8ef9bc088d6ddf02b02f0ba4161b6d675c573e548f89f",
-      "version": "202611282343",
-      "lastModified": "2026-11-28T23:43:56.000Z",
-      "contentLastModified": "28 Nov 2026 23:43 UTC",
-      "serverLastModified": "Sat, 28 Nov 2026 23:43:56 GMT",
-      "etag": "W/\"6b0b673c-174644\"",
-      "size": 1525316,
+      "hash": "6a65deb847b8cdf90650623f428eca1c4211d6af8ad05bbddd0c758d15905a2c",
+      "version": "202611290147",
+      "lastModified": "2026-11-29T01:48:27.000Z",
+      "contentLastModified": "29 Nov 2026 01:47 UTC",
+      "serverLastModified": "Sun, 29 Nov 2026 01:48:27 GMT",
+      "etag": "W/\"6b0b846b-174683\"",
+      "size": 1525379,
       "changeReason": "content hash changed and timestamp newer and ETag changed",
       "expires": "4 days (update frequency)",
-      "ageHours": "0.3",
+      "ageHours": "0.2",
       "isStale": false,
-      "ageAnalysis": "Fresh: 0.3 hours old"
+      "ageAnalysis": "Fresh: 0.2 hours old"
     }
   ],
   "staleFiles": []

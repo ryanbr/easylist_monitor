@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202611282343
+! Version: 202611290147
 ! Title: EasyPrivacy
-! Last modified: 28 Nov 2026 23:43 UTC
+! Last modified: 29 Nov 2026 01:47 UTC
 ! Expires: 4 days (update frequency)
-! Commit: c770104cf699936a224ec2adf5e77ec895ea5c70
+! Commit: b43f8a8c70a6cc12e5963a68d56478bfcf288033
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -15728,6 +15728,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||affiliates.purevpn.com^
 ||agbi.com/kqmp6?
 ||agoda.net/v2/track
+||ai-watch.live/__l5e/trackevents
 ||aim.cloudflare.com/__log
 ||airgreenland.com/tracking/
 ||airtable.com/internal/
@@ -16553,6 +16554,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||gofundme.com/track
 ||gog-statics.com/js/frontpagelogintracking-$script,domain=gog.com
 ||gog-statics.com/js/loginTracking-$script,domain=gog.com
+||gogoanime.is/anclytic-ajax
 ||goodcar.com/js/parts/fp.js
 ||goodfon.com/stat/
 ||goodreads.com/logging
