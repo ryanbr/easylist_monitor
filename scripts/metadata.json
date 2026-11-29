@@ -1,16 +1,16 @@
 {
   "easylist.txt": {
-    "lastModified": "2026-11-29T07:51:41.000Z",
-    "etag": "W/\"6b0bd98d-1ffeb9\"",
-    "version": "202611290751",
-    "lastChecked": "2026-11-29T08:01:45.411Z",
-    "size": 2095592
+    "lastModified": "2026-11-29T09:52:30.000Z",
+    "etag": "W/\"6b0bf5de-2001db\"",
+    "version": "202611290951",
+    "lastChecked": "2026-11-29T10:01:25.248Z",
+    "size": 2096394
   },
   "easyprivacy.txt": {
-    "lastModified": "2026-11-29T07:54:23.000Z",
-    "etag": "W/\"6b0bda2f-1746e0\"",
-    "version": "202611290753",
-    "lastChecked": "2026-11-29T08:01:46.457Z",
+    "lastModified": "2026-11-29T09:52:30.000Z",
+    "etag": "W/\"6b0bf5de-1746e0\"",
+    "version": "202611290951",
+    "lastChecked": "2026-11-29T10:01:26.298Z",
     "size": 1525472
   }
 }
