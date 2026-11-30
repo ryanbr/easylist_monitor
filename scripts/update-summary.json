@@ -1,38 +1,38 @@
 {
   "updated": 2,
-  "timestamp": "2026-11-30T10:01:47.081Z",
+  "timestamp": "2026-11-30T12:01:42.550Z",
   "lists": [
     {
       "filename": "easylist.txt",
       "url": "https://easylist.to/easylist/easylist.txt",
-      "hash": "ed31cf247365f83aca09353eff327d5b4031ee3f768fc0fae4d9f89da5cdf561",
-      "version": "202611300947",
-      "lastModified": "2026-11-30T09:47:59.000Z",
-      "contentLastModified": "30 Nov 2026 09:47 UTC",
-      "serverLastModified": "Mon, 30 Nov 2026 09:47:59 GMT",
-      "etag": "W/\"6b0d464f-1fc4ab\"",
-      "size": 2080730,
+      "hash": "d0f210f06a53f76d899082ff9ff8d23c565600bde0c3c9f2320ba852b4dd81e2",
+      "version": "202611301158",
+      "lastModified": "2026-11-30T11:59:26.000Z",
+      "contentLastModified": "30 Nov 2026 11:58 UTC",
+      "serverLastModified": "Mon, 30 Nov 2026 11:59:26 GMT",
+      "etag": "W/\"6b0d651e-1fc74b\"",
+      "size": 2081402,
       "changeReason": "content hash changed and timestamp newer and ETag changed",
       "expires": "4 days (update frequency)",
-      "ageHours": "0.2",
+      "ageHours": "0.0",
       "isStale": false,
-      "ageAnalysis": "Fresh: 0.2 hours old"
+      "ageAnalysis": "Fresh: 0.1 hours old"
     },
     {
       "filename": "easyprivacy.txt",
       "url": "https://easylist.to/easylist/easyprivacy.txt",
-      "hash": "b49a395a6854f6c8a79033d84159797ce56759d2e961cd3ea4d0d7ace2004cb8",
-      "version": "202611300947",
-      "lastModified": "2026-11-30T09:47:59.000Z",
-      "contentLastModified": "30 Nov 2026 09:47 UTC",
-      "serverLastModified": "Mon, 30 Nov 2026 09:47:59 GMT",
-      "etag": "W/\"6b0d464f-1746f8\"",
+      "hash": "da36fb286a84ddf3ca8eeb7ed24b5e6c68b5b6591d54a8acd248ead6ec9e3a6e",
+      "version": "202611301154",
+      "lastModified": "2026-11-30T11:55:07.000Z",
+      "contentLastModified": "30 Nov 2026 11:54 UTC",
+      "serverLastModified": "Mon, 30 Nov 2026 11:55:07 GMT",
+      "etag": "W/\"6b0d641b-1746f8\"",
       "size": 1525496,
       "changeReason": "content hash changed and timestamp newer and ETag changed",
       "expires": "4 days (update frequency)",
-      "ageHours": "0.2",
+      "ageHours": "0.1",
       "isStale": false,
-      "ageAnalysis": "Fresh: 0.2 hours old"
+      "ageAnalysis": "Fresh: 0.1 hours old"
     }
   ],
   "staleFiles": []
