@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202611302156
+! Version: 202612010001
 ! Title: EasyPrivacy
-! Last modified: 30 Nov 2026 21:56 UTC
+! Last modified: 01 Dec 2026 00:01 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 303c7cfab5d79f8258b69897446add04bf3307e3
+! Commit: 5112316f30be1d3156ae946f39406da79868685b
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -17786,6 +17786,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tracking.shopstyle.com^
 ||tracking.unrealengine.com^
 ||tracking.wallapop.com^
+||tracking.wellhub.com^
 ||trackr.vivenu.com^
 ||tradingview-widget.com/static/bundles/embed/snowplow-embed-widget-tracker.$script
 ||tradingview.com/ping
@@ -54589,6 +54590,8 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||ens.tagblatt.ch^
 ||epimetheus.navigator.web.de^
 ||epochtimes.de/epoch-mp/epoch_mp.min.js
+||erizun.suedostschweiz.ch/e/
+||erizun.suedostschweiz.ch/i/
 ||eum.instana.rewe-group.com^
 ||event-collector.prd.data.s.joyn.de^
 ||events.limango.com^
