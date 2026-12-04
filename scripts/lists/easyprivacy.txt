@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612041557
+! Version: 202612041753
 ! Title: EasyPrivacy
-! Last modified: 04 Dec 2026 15:57 UTC
+! Last modified: 04 Dec 2026 17:53 UTC
 ! Expires: 4 days (update frequency)
-! Commit: fc6408d3cacdea6f5d955e34bbc07ad39d5c6d3e
+! Commit: 014ee2ae390cb8bae733179ebaae6f50229eb5f4
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -6898,6 +6898,7 @@ omni.soundestlink.com$image
 ||allycode.com^
 ||allycoop.com^
 ||almondbuns.com^
+||almostunited.com^
 ||alohamiles.com^
 ||alongwindedguy.com^
 ||aloofmetal.com^
@@ -7057,6 +7058,7 @@ omni.soundestlink.com$image
 ||birdskeeper.com^
 ||birthdaybelief.com^
 ||biscuitbox.net^
+||bisontanks.com^
 ||biztoolsbrief.com^
 ||blackbelted.com^
 ||blackrednecks.com^
@@ -7173,6 +7175,7 @@ omni.soundestlink.com$image
 ||campcounselor.net^
 ||cannonborough.com^
 ||cannonchange.com^
+||cantpass.com^
 ||canvasandsocks.com^
 ||canyonpizza.net^
 ||capitalopera.com^
