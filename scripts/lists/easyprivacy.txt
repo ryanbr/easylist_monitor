@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612040352
+! Version: 202612040559
 ! Title: EasyPrivacy
-! Last modified: 04 Dec 2026 03:52 UTC
+! Last modified: 04 Dec 2026 05:59 UTC
 ! Expires: 4 days (update frequency)
-! Commit: d9c793b392bc8bc15d21238b0b6e7217a72f8211
+! Commit: d7812fc25801b4e4ac6c84a6fb4d9330476d409c
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -839,6 +839,7 @@
 /DG/DEFAULT/rest/*
 /dg_measurement_protocol.js
 /dh-analytics-prod/*
+/didomi-unblocker.min.js
 /diffuser.js
 /digital-data-enrichment.min.js
 /discourse-fingerprint_
