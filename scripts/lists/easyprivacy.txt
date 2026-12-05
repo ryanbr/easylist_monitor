@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612051554
+! Version: 202612051743
 ! Title: EasyPrivacy
-! Last modified: 05 Dec 2026 15:54 UTC
+! Last modified: 05 Dec 2026 17:43 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 1a25cfcb5a9c276317c50a93e27d71143772d3ea
+! Commit: 45d98e1ac053167e8b927f0f48c490016fd61ab5
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -1005,6 +1005,7 @@
 /fbpixel.js
 /fcp/v1/i
 /fdmg-tag-manager/tags.js
+/fdn/bootstrap/|$script
 /fe_logger?
 /feature/metrics$xmlhttprequest
 /federated-analytics.all.min.js
