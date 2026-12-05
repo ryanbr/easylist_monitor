@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612050350
+! Version: 202612050547
 ! Title: EasyPrivacy
-! Last modified: 05 Dec 2026 03:50 UTC
+! Last modified: 05 Dec 2026 05:47 UTC
 ! Expires: 4 days (update frequency)
-! Commit: d760d9cb6b9cbc9ac15feb14e378731513ae133f
+! Commit: ebbd08ec0510510844fdbd9e20e4e1c3809f3547
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -11125,6 +11125,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api.bluecore.app/api/track/
 ||api.collarity.com/cws/*http
 ||api.config-security.com/first
+||api.cookiewow.com/api/v1/page_views
 ||api.country.is^$third-party
 ||api.croct.io^
 ||api.dappier.com/app/widget/logwidgetevent
@@ -11804,7 +11805,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||direct-collect.dy-api.eu^
 ||direct-events-collector.spot.im^
 ||directnews.co.uk/feedtrack/
-||directory.cookieyes.com/api/v1/ip
 ||discovery.evvnt.com/prd/evvnt_discovery_plugin-latest.min.js
 ||disqus.com/api/ping
 ||disqus.com/event.js?$script
