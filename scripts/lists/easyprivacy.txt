@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612081950
+! Version: 202612082153
 ! Title: EasyPrivacy
-! Last modified: 08 Dec 2026 19:50 UTC
+! Last modified: 08 Dec 2026 21:53 UTC
 ! Expires: 4 days (update frequency)
-! Commit: af977d7b0ea066182a922446e9d7ae34923a146c
+! Commit: a4cc68aee8d5f558635df0795c27e95766fac176
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8041,6 +8041,7 @@ omni.soundestlink.com$image
 ||ideamornings.com^
 ||idlecollect.com^
 ||idsmodules.com^
+||iguanaowners.com^
 ||illinvention.com^
 ||illustriousoatmeal.com^
 ||imagebuffer.com^
