@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612080148
+! Version: 202612080357
 ! Title: EasyPrivacy
-! Last modified: 08 Dec 2026 01:48 UTC
+! Last modified: 08 Dec 2026 03:57 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 7059485085496ff3c3adca239b6e6d05689929ee
+! Commit: 31515eaf00e06e62be34b4201422bee74b4693ac
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7008,6 +7008,7 @@ omni.soundestlink.com$image
 ||barrelcider.com^
 ||bartcons.com^
 ||baseboosters.com^
+||basicmeet.com^
 ||basketballbelieve.com^
 ||baskettexture.com^
 ||bastingart.com^
@@ -7024,6 +7025,7 @@ omni.soundestlink.com$image
 ||beddingdownbaby.com^
 ||bedsberry.com^
 ||beelinecolor.com^
+||beepmess.com^
 ||beewhispering.com^
 ||beginnerpancake.com^
 ||begoniaflora.com^
