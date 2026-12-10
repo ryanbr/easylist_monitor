@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612092351
+! Version: 202612100151
 ! Title: EasyPrivacy
-! Last modified: 09 Dec 2026 23:51 UTC
+! Last modified: 10 Dec 2026 01:51 UTC
 ! Expires: 4 days (update frequency)
-! Commit: c77fd20cd7d2f12e8a5b701040fe091ffae3ba9d
+! Commit: e6e081e1f9bd99dff8e4e134b8abab43bf90be10
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8176,6 +8176,7 @@ omni.soundestlink.com$image
 ||lazylivingroom.com^
 ||lazypecan.com^
 ||ldrws.com^
+||leadlatte.com^
 ||leafpilot.com^
 ||leaplunchroom.com^
 ||leapquick.com^
@@ -8197,6 +8198,7 @@ omni.soundestlink.com$image
 ||limecodesign.com^
 ||limepeal.com^
 ||limitowl.com^
+||limotrolley.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^
@@ -16317,6 +16319,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||dd.nytimes.com^
 ||dd.reuters.com^
 ||dd.viator.com^
+||dd.vinted.lt^
 ||ddome-tag.blablacar.com^
 ||dealdash.com/tracker-json
 ||dealnews.com/lw/ul.php
@@ -16818,6 +16821,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||jzq915.playmobil.com^
 ||k.p-n.io/event-stream
 ||k.qwant.com^
+||k7v3q2.vinted.com^
 ||kaggle.com/api/i/diagnostics.MetricsService
 ||kansascity.com/nyb-zsooli/
 ||kape.dataplane.rudderstack.com^
@@ -16908,6 +16912,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||logging.api.intuit.com^
 ||loglady.kiwi.com^
 ||logofa.st/js/script.js
+||logs-ingress.svc.vinted.com^
 ||logs.hotstar.com^
 ||logs.naukri.com^
 ||logs.netflix.com^
@@ -16983,6 +16988,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||metacrawler.com/pingback
 ||metis.truecaller.com^
 ||metrics-a.wbx2.com^
+||metrics-ingress-web.svc.vinted.com^
 ||metrics.audius.co^
 ||metrics.bangbros.com^
 ||metrics.camsoda.com^
@@ -16999,6 +17005,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||metrics.syf.com^
 ||metrics.ted.com^
 ||metrics.th.gl^
+||metrics.vinted.lt^
 ||metricsishare.rediff.com^
 ||metro.co.uk/base/rta/
 ||metro.co.uk/cvx/client/sync/fpc?
@@ -17580,6 +17587,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stat.tildacdn.com^
 ||stat.turb.pw^
 ||stat.vulkanvegas.com^
+||static-assets.vinted.com/datadome/
 ||static.foxnews.com/static/leap/sites/fnc/metrics.js
 ||statista.com/data/ptm.gif
 ||statistics.darkreader.app^
