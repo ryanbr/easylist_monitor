@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612102146
+! Version: 202612110002
 ! Title: EasyPrivacy
-! Last modified: 10 Dec 2026 21:46 UTC
+! Last modified: 11 Dec 2026 00:02 UTC
 ! Expires: 4 days (update frequency)
-! Commit: b4d27b1883f8cf63563e44fa8c5271112a67701b
+! Commit: 9529556405f246a0a8aa1c8ff53963969ad3925f
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7042,6 +7042,7 @@ omni.soundestlink.com$image
 ||bestcoffeemachine.net^
 ||bestpriceonly.com^
 ||bestshoesboot.com^
+||bestspoil.com^
 ||bestsportsbra.com^
 ||betazebra.com^
 ||bewilderedbattle.com^
@@ -18623,6 +18624,11 @@ cbssports.com,gbatemp.net,news.com.au,pcworld.com,usatoday.com##+js(set, admiral
 usatoday.com##+js(set, gnt.x.adm, '')
 foxnews.com##+js(set-constant, admrlWpJsonP, emptyObj)
 foxbusiness.com,foxnews.com##+js(set-cookie-reload, admbenefits, 1)
+! adg/ios
+foxbusiness.com,foxnews.com##+js(prevent-innerHTML, *, /-logo\.svg/i)
+foxbusiness.com,foxnews.com##+js(ra, class, div[style*=visibility], stay)
+foxbusiness.com,foxnews.com##+js(ra, style, body[style*=overflow], stay)
+foxbusiness.com,foxnews.com##+js(ra, style, html[style*=overflow], stay)
 ||operationsports.com/wp-json/navy/v1/tag?pid=
 ! noopjson
 ||askdriver.com^$redirect=noopjs,script
