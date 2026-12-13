@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612131559
+! Version: 202612131756
 ! Title: EasyPrivacy
-! Last modified: 13 Dec 2026 15:59 UTC
+! Last modified: 13 Dec 2026 17:56 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 77b8a52b10d156c44b34019fcee2bb97c31cf2c6
+! Commit: f5daa760d6c8b7656692bbba306e7431b8d80e96
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -9040,6 +9040,7 @@ omni.soundestlink.com$image
 ||siderain.com^
 ||sidetrades.com^
 ||sierrakermit.com^
+||sigmawizard.com^
 ||signalartists.com^
 ||signalszone.com^
 ||signaturepod.com^
@@ -9151,6 +9152,7 @@ omni.soundestlink.com$image
 ||soundmachine.net^
 ||soundmuseums.com^
 ||soundstocking.com^
+||souptasting.com^
 ||sourcecodeapp.com^
 ||sourcecodeinfo.com^
 ||sourceoak.com^
@@ -9492,6 +9494,7 @@ omni.soundestlink.com$image
 ||truculentrate.com^
 ||truebackpack.com^
 ||truejasmine.com^
+||truescuba.com^
 ||trueselfkeys.com^
 ||trustmodule.com^
 ||tumbleicicle.com^
