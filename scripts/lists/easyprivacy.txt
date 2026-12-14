@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612141546
+! Version: 202612141746
 ! Title: EasyPrivacy
-! Last modified: 14 Dec 2026 15:46 UTC
+! Last modified: 14 Dec 2026 17:46 UTC
 ! Expires: 4 days (update frequency)
-! Commit: f4806650ad4d220cce7636b7ca188daa8d20fa8c
+! Commit: 6e3d91670ea5b46d4078e69eb4dd701f62ceb1f4
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -3585,7 +3585,6 @@ omni.soundestlink.com$image
 ||admediasales.com^
 ||admetrics.events^
 ||adnext.co^
-||adnz.co^
 ||adrsbl.io^
 ||adrtx.net^
 ||adscore.com^
@@ -10913,9 +10912,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ade.googlesyndication.com^
 ||adfox.yandex.ru^
 ||adlog.com.com^
-||adnz.co/api/ws-events-sink/
-||adnz.co/dmp/publisher.js
-||adnz.co/header.js
 ||adobedc.net/collector/
 ||adora-cdn.com/adora-start.js
 ||ads-tracking.beop.io^
@@ -14484,7 +14480,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ablida.net^$third-party
 ||adc-srv.net/retargeting.php
 ||adm24.de/hp_counter/$third-party
-||adnz.co/semantiq/semantiq.js
 ||advantage.digitalsunray.com^
 ||aftonbladet.se/trafikfonden/
 ||agitos.de/content/track?
