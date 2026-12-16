@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612161946
+! Version: 202612162154
 ! Title: EasyPrivacy
-! Last modified: 16 Dec 2026 19:46 UTC
+! Last modified: 16 Dec 2026 21:54 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 832753edab4e58328ab8c6b979f4ccca437eca96
+! Commit: 587e3a9a91689588578c1d8e6a5a84eea74d8ec2
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -2253,6 +2253,7 @@
 /shreddit/perfMetrics
 /sig/1?domain=
 /silveregg/js/cookie_lib.js
+/simple.gif?*&hostname=$image
 /simple_reach.js
 /simtracker.min.js
 /site24x7rum-min.js
@@ -8214,6 +8215,7 @@ omni.soundestlink.com$image
 ||limepeal.com^
 ||limitowl.com^
 ||limotrolley.com^
+||linkmil.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^
@@ -14688,6 +14690,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||xnewsletter.de/count/counter.php?
 ||zs.dhl.de^
 ! Arabic
+||checkout.tabby.ai/dp-event-collector/
 ||shofonline.org/javashofnet/ti.js
 ||stat.kwikmotion.com^
 ||wsimg.com/signals/$script,third-party
@@ -16076,6 +16079,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||beforeitsnews.com/core/ajax/counter/count.php^
 ||behance.net/log
 ||behance.net/v2/logs
+||benzinga.com/www/data_collector
 ||beoecomapim.bang-olufsen.com^
 ||bestpornsites.tv/i/js/extra/metrics.js
 ||bfp.capitalone.com^
@@ -16763,6 +16767,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||hqq.tv/cdn-cgi/trace
 ||html5games.com/event/
 ||htrace.wetvinfo.com^
+||hub2.eldorado.gg^
 ||hubspot.com/api/usage-logging/
 ||huggingface.co/js/script.js
 ||hulkshare.com/ajax/tracker.php
@@ -55569,6 +55574,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||2m.ma/tracking/
 ||khamsat.com/ajax/account_stats?
 ||mosoah.com/analytics.js
+||razi.sa/_app/e/api/s/track
 ||stats.panet.com^
 ||strema.top/ping/?
 ||tags.aljazeera.net^
