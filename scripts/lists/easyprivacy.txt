@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612170351
+! Version: 202612170553
 ! Title: EasyPrivacy
-! Last modified: 17 Dec 2026 03:51 UTC
+! Last modified: 17 Dec 2026 05:53 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 3c3c27aa40cf01bc5436eaafbae0af06e16e805a
+! Commit: 8dc5ed83e28ffc11d80fd46b51e6229e7911bae4
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8838,6 +8838,7 @@ omni.soundestlink.com$image
 ||rememberdiscussion.com^
 ||remixbistro.com^
 ||remixslot.com^
+||remoterange.com^
 ||rentinfinity.com^
 ||rentinfrared.com^
 ||rentpenny.com^
@@ -9657,6 +9658,7 @@ omni.soundestlink.com$image
 ||wellgroomedapparel.com^
 ||wellgroomedhydrant.com^
 ||wellscopy.com^
+||wentasunder.com^
 ||westsideglobe.com^
 ||whimsicalcanyon.com^
 ||whimsicalgrove.com^
