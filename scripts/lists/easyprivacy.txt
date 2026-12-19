@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612190143
+! Version: 202612190345
 ! Title: EasyPrivacy
-! Last modified: 19 Dec 2026 01:43 UTC
+! Last modified: 19 Dec 2026 03:45 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 6b53803de96a307990f4b2ff1a142fbc41e754b5
+! Commit: 252ba821b145490a5fcbdbfab74cbb9c5530d48f
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -5421,6 +5421,7 @@ omni.soundestlink.com$image
 ||lucidel.com^$third-party
 ||luckyorange.com^$third-party
 ||luckyorange.net^$third-party
+||luigisbox.tech^$third-party
 ||lumatag.co.uk^$third-party
 ||luminate.com^$third-party
 ||lxtrack.com^$third-party
@@ -11553,6 +11554,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.stamped.io/cdn/images/pixel.png
 ||cdn.statically.io/gh/opcdn/analytics/main/script.js
 ||cdn.super.com/remote-event-registry.json
+||cdn.thenewsbox.net/m/impression
 ||cdn.tolt.io/tolt.js
 ||cdn.usefathom.com^
 ||cdn.visits.dqapis.com^
@@ -16350,6 +16352,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cxgpt1.goindigo.in/forward/v2/track
 ||cybernews.com/clientfpid/
 ||d.analyticsmania.com^
+||d.fredrin.com^
 ||d.skk.moe^
 ||d401.dollartree.com^
 ||d712.theinformation.com^
@@ -16844,6 +16847,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||insideevs.com/analytics.js
 ||insights-mxp-cdn.coursecareers.com^
 ||insights.builderprofile.aws.dev^
+||insights.pickr.com.au^
 ||instagram.com/ajax/bz
 ||instagram.com/ajax/qm/?
 ||instructables.com/counter
@@ -17839,6 +17843,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||target.nejm.org^
 ||targeting.washpost.nile.works^
 ||tc.geniusmonkey.com^
+||tc.prusa3d.com^
 ||tccd.douglas.
 ||td.airdroid.com^
 ||tealium-proxy.libertex.org^
