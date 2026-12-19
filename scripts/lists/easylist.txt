@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612190936
+! Version: 202612191150
 ! Title: EasyList
-! Last modified: 19 Dec 2026 09:36 UTC
+! Last modified: 19 Dec 2026 11:50 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 183ed74f15550e27cd9426f4fcf7aa279027dcd3
+! Commit: 7c915a7233b99680b682798cdf4ec42db553608d
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -24168,6 +24168,7 @@ browsershots.org#@#.advert_area
 ||cruncherpatiencestoreroom.com^
 ||crunchysheathstruck.com^
 ||crunkdemur.rest^
+||crunkwallaby.com^
 ||crusdezalgozq.space^
 ||crusepipidwhittaw.cfd^
 ||crusetsacker.com^
@@ -41774,6 +41775,7 @@ browsershots.org#@#.advert_area
 ||nickelfrogman.click^
 ||nickelstapoun.com^
 ||nickessence.com^
+||nickiemoolschester.cyou^
 ||nickiepithier.qpon^
 ||nicyosyoxyvvw.space^
 ||nidakcdk.com^
@@ -48211,6 +48213,7 @@ browsershots.org#@#.advert_area
 ||reedsoutpop.com^
 ||reefierblibe.qpon^
 ||reefsetupaccidentally.com^
+||reefspt.com^
 ||reefunderage.com^
 ||reejectdoaty.click^
 ||reekonefoldonefoldslang.com^
@@ -48868,6 +48871,7 @@ browsershots.org#@#.advert_area
 ||rjgfvejdujegg.site^
 ||rjiabaqzpzndn.website^
 ||rjlfacjephuqy.website^
+||rjlknereytnuz.website^
 ||rjqwkmcvxsouz.space^
 ||rjqxnscfpzsau.website^
 ||rjrflywubejow.website^
@@ -49870,6 +49874,7 @@ browsershots.org#@#.advert_area
 ||sapientoctoateanteva.cfd^
 ||saplingtyndvacual.cyou^
 ||sapmgtkvtoulm.space^
+||sapolendu.com^
 ||sapotatruth.com^
 ||sappedbebled.com^
 ||sappedeyeflap.cfd^
@@ -50072,6 +50077,7 @@ browsershots.org#@#.advert_area
 ||scorchsorchic.com^
 ||scornfulleg.com^
 ||scornwhile.com^
+||scornymatapandu.cyou^
 ||scosxdbbwvujd.online^
 ||scotermarsoon.cyou^
 ||scotersbelock.com^
@@ -52070,6 +52076,7 @@ browsershots.org#@#.advert_area
 ||stipesmidship.click^
 ||stirrastaithe.com^
 ||stisoehfehdlnv.com^
+||stithbasso.com^
 ||stjkcxsematcz.online^
 ||stjmnallynran.online^
 ||stklvezvixdld.space^
@@ -53745,6 +53752,7 @@ browsershots.org#@#.advert_area
 ||tmdtoxcrjwljb.site^
 ||tmdwrfidwrdml.space^
 ||tmdwsuxytmmcj.site^
+||tmdzqotrquien.space^
 ||tmematamakah.com^
 ||tmfohjsxdpoqg.space^
 ||tmftllgmyklie.online^
@@ -61308,6 +61316,7 @@ browsershots.org#@#.advert_area
 ||zjqhikudyexpw.space^
 ||zjrhhdnfjwvhe.site^
 ||zjrhszupbooop.site^
+||zjrkntlachfbg.space^
 ||zjskecnjpgdcm.online^
 ||zjspxohftdmow.site^
 ||zjsyscbvw.com^
@@ -63809,6 +63818,7 @@ browsershots.org#@#.advert_area
 ||bubblyrabbit.pro^
 ||bubblywater.biz^
 ||buddyhold.com^
+||buffalospruce.com^
 ||buffaloviolet.com^
 ||butcornyyet.com^
 ||buzzingnippy.com^
@@ -64344,6 +64354,7 @@ browsershots.org#@#.advert_area
 ||sweetradish.biz^
 ||swiftcedarmeadow.com^
 ||tamealongpast.com^
+||terracereads.com^
 ||thankfulbelt.com^
 ||thankfulbucket.biz^
 ||thankfulfalcon.com^
@@ -78741,7 +78752,7 @@ dailytruthreport.com##a[onclick^="javascript:window.open('https://bit.ly/"]
 controllerstech.com,simpleflying.com##a[rel*="sponsored"]
 amishamerica.com##a[rel="nofollow"] > img
 gab.com##a[rel="noopener"][target="_blank"][href^="https://grow.gab.com/go/"]
-downforeveryoneorjustme.com,eupersonalfinance.eu,useragents.me##a[rel="sponsored"]
+downforeveryoneorjustme.com,eupersonalfinance.eu,majorgeeks.com,useragents.me##a[rel="sponsored"]
 nslookup.io,stackabuse.com,unsplash.com##a[rel^="sponsored"]
 colombotimes.lk##a[target="_blank"] img:not([src*="app.jpg"])
 opensubtitles.org##a[target="_blank"][href^="https://www.amazon.com/gp/search"]
