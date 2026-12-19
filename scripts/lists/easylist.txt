@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612190543
+! Version: 202612190732
 ! Title: EasyList
-! Last modified: 19 Dec 2026 05:43 UTC
+! Last modified: 19 Dec 2026 07:32 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 1edbc7c31f24c576b3cdaf9c87123da9e77b530f
+! Commit: a9f9d936a153f5604f6d86f65fa5568760fffe5b
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -20903,6 +20903,7 @@ browsershots.org#@#.advert_area
 ||bmwjdcvvlhbrb.space^
 ||bmxpsxdqliuhj.space^
 ||bmxveesrzlzyg.online^
+||bmyvaqzisqu.de^
 ||bn5x.net^
 ||bnafiipbdgjzc.online^
 ||bnakoeekmxmyl.website^
@@ -31677,6 +31678,7 @@ browsershots.org#@#.advert_area
 ||grindharassment.com^
 ||grindsteeplesprung.com^
 ||griony.xyz^
+||grippechakobualii.cyou^
 ||gripping-bread.com^
 ||gripping-table.com^
 ||grippingdelay.com^
@@ -52271,6 +52273,7 @@ browsershots.org#@#.advert_area
 ||suburbincriminatesubdue.com^
 ||subwayeachaccompaniment.com^
 ||subwayhumility.com^
+||subwayseawans.cfd^
 ||subwhfrsfjcip.online^
 ||succahscoralla.com^
 ||successconfusequick.com^
@@ -55367,6 +55370,7 @@ browsershots.org#@#.advert_area
 ||undustystubber.qpon^
 ||uneasyupstandingsubsist.com^
 ||uneatedlibitum.com^
+||unedgedlamdavend.cyou^
 ||unedgedshank.com^
 ||unegcphxspcrx.site^
 ||uneheabmusewm.website^
@@ -56562,6 +56566,7 @@ browsershots.org#@#.advert_area
 ||vfamnpvtqmhpw.site^
 ||vfbyodygylncy.site^
 ||vfcakwrxiaaws.site^
+||vfcc8uc3m1mpmt6.rest^
 ||vfdwwazxbnguh.site^
 ||vffiobtknfxce.online^
 ||vffkhnbxpncce.site^
@@ -59156,6 +59161,7 @@ browsershots.org#@#.advert_area
 ||xemblluoltkpu.site^
 ||xemmgygfgjytb.website^
 ||xemswfbrdhrts.website^
+||xeoxif5772r169kr4kekm7t3.cfd^
 ||xepaijcfgvzje.online^
 ||xequdtvtefuzy.space^
 ||xerasiacyamidcloop.cyou^
@@ -59849,6 +59855,7 @@ browsershots.org#@#.advert_area
 ||xylidindetat.cyou^
 ||xylitesmash.com^
 ||xylitesnoga.cyou^
+||xyloylhic.rest^
 ||xynbvqwdtweib.site^
 ||xynfpgupmqkvd.space^
 ||xynthfjiefofs.site^
@@ -64388,6 +64395,7 @@ browsershots.org#@#.advert_area
 ||whatfastfen.com^
 ||wheretill.com^
 ||whichfreely.com^
+||whiteningdream.com^
 ||whoboring.com^
 ||whoeverhow.com^
 ||whollyeven.com^
@@ -76616,6 +76624,7 @@ cricket365.com,football365.com,golf365.com,loverugbyleague.com,planetf1.com,plan
 indiabusinessjournal.com##.pt--20
 kathmandupost.com##.pt-0
 politico.com##.pt-\[1\.25rem\]
+mycoloradoparks.com##.pt-header-offset
 steamladder.com##.pt-large
 1980-games.com,coleka.com,gameslol.net,theportugalnews.com,tolonews.com##.pub
 starsinsider.com##.pub-container
@@ -80165,7 +80174,7 @@ financemagnates.com##.article-sidebar__video-banner
 ibtimes.com,latintimes.com,sciencetimes.com##.article-videoplayer
 people.com##.article__broad-video
 thegrio.com##.aspect-ratio-box
-gizmodo.com,headlinesplus.com,lgbtqnation.com,space.com##.aspect-video
+gizmodo.com,headlinesplus.com,lgbtqnation.com,mycoloradoparks.com,space.com##.aspect-video
 kotaku.com##.aspect-video:has(#cnx-player-main)
 digitaltrends.com##.b-connatix
 bmwblog.com##.bmwbl-video-in-content
