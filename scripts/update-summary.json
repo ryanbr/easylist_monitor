@@ -1,38 +1,38 @@
 {
   "updated": 2,
-  "timestamp": "2026-12-24T14:01:31.891Z",
+  "timestamp": "2026-12-24T16:01:29.186Z",
   "lists": [
     {
       "filename": "easylist.txt",
       "url": "https://easylist.to/easylist/easylist.txt",
-      "hash": "5ec88926062d22db6c5cdc73dc1cc8f81a4f27eaa52937f9db544d0af9e8c601",
-      "version": "202612241358",
-      "lastModified": "2026-12-24T13:58:56.000Z",
-      "contentLastModified": "24 Dec 2026 13:58 UTC",
-      "serverLastModified": "Thu, 24 Dec 2026 13:58:56 GMT",
-      "etag": "W/\"6b2d2520-21f12c\"",
-      "size": 2223195,
-      "changeReason": "content hash changed and timestamp newer and ETag changed",
-      "expires": "4 days (update frequency)",
-      "ageHours": "0.0",
-      "isStale": false,
-      "ageAnalysis": "Fresh: 0.1 hours old"
-    },
-    {
-      "filename": "easyprivacy.txt",
-      "url": "https://easylist.to/easylist/easyprivacy.txt",
-      "hash": "c78e5239b4ae50d3626a391cf0451de2997e99383b9666ac2471d29bf5a95285",
-      "version": "202612241354",
-      "lastModified": "2026-12-24T13:55:07.000Z",
-      "contentLastModified": "24 Dec 2026 13:54 UTC",
-      "serverLastModified": "Thu, 24 Dec 2026 13:55:07 GMT",
-      "etag": "W/\"6b2d243b-1769dd\"",
-      "size": 1534429,
+      "hash": "aea2be3bb88332425634cf40b8e70cab5ce44216139c8ab22f8425dfb60969ad",
+      "version": "202612241551",
+      "lastModified": "2026-12-24T15:52:33.000Z",
+      "contentLastModified": "24 Dec 2026 15:51 UTC",
+      "serverLastModified": "Thu, 24 Dec 2026 15:52:33 GMT",
+      "etag": "W/\"6b2d3fc1-21f3c5\"",
+      "size": 2223860,
       "changeReason": "content hash changed and timestamp newer and ETag changed",
       "expires": "4 days (update frequency)",
       "ageHours": "0.1",
       "isStale": false,
-      "ageAnalysis": "Fresh: 0.1 hours old"
+      "ageAnalysis": "Fresh: 0.2 hours old"
+    },
+    {
+      "filename": "easyprivacy.txt",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "hash": "17102b7b1f11486be7422294cd020febf5e87d52ca736ebcac6507308b13f731",
+      "version": "202612241551",
+      "lastModified": "2026-12-24T15:52:33.000Z",
+      "contentLastModified": "24 Dec 2026 15:51 UTC",
+      "serverLastModified": "Thu, 24 Dec 2026 15:52:33 GMT",
+      "etag": "W/\"6b2d3fc1-1769ee\"",
+      "size": 1534446,
+      "changeReason": "content hash changed and timestamp newer and ETag changed",
+      "expires": "4 days (update frequency)",
+      "ageHours": "0.1",
+      "isStale": false,
+      "ageAnalysis": "Fresh: 0.2 hours old"
     }
   ],
   "staleFiles": []
