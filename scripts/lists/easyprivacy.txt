@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612232151
+! Version: 202612232353
 ! Title: EasyPrivacy
-! Last modified: 23 Dec 2026 21:51 UTC
+! Last modified: 23 Dec 2026 23:53 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 97c77d177200fc043bb1bb6b4160f0d4cfbd3168
+! Commit: a6ab17c5825aa98490a8ed14837ec4288744045b
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -318,6 +318,7 @@
 /analytics/click?
 /analytics/collect?
 /analytics/comscore.js
+/analytics/data-collector.
 /analytics/dist/analytics.min.js
 /analytics/embed/*
 /analytics/event$domain=~app.diagrams.net
@@ -5401,6 +5402,7 @@ omni.soundestlink.com$image
 ||loginfra.com^$third-party
 ||logmatic.io^$third-party
 ||lognormal.net^$third-party
+||logr-in.com^$third-party
 ||logr-ingest.com^$third-party
 ||logrocket.com^$third-party
 ||logrocket.io^$third-party
@@ -9465,6 +9467,7 @@ omni.soundestlink.com$image
 ||themangotea.com^
 ||themegoats.com^
 ||themepicker.com^
+||themerun.com^
 ||thepetcube.com^
 ||thepowerstones.com^
 ||therapeuticcars.com^
@@ -17716,6 +17719,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stat.vulkanvegas.com^
 ||static-assets.vinted.com/datadome/
 ||static.foxnews.com/static/leap/sites/fnc/metrics.js
+||static.slatecdn.net/mixpanel/$script,domain=shots.net
 ||statista.com/data/ptm.gif
 ||statistics.darkreader.app^
 ||statistics.streamdav.com^
