@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612250951
+! Version: 202612251146
 ! Title: EasyList
-! Last modified: 25 Dec 2026 09:51 UTC
+! Last modified: 25 Dec 2026 11:46 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 776a675017bd82093ed53dd6d5c3e92f0affa109
+! Commit: ba97c18fcc5f0e43c6e334b6e70b71ab6a1a7db1
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -6582,7 +6582,6 @@ _800x80_
 ##.ad-notice-small
 ##.ad-observer
 ##.ad-oms
-##.ad-on
 ##.ad-on-top
 ##.ad-one
 ##.ad-other
@@ -24250,6 +24249,7 @@ browsershots.org#@#.advert_area
 ||cpxinteractive.com^
 ||cq3gblk8lq9co826kvn.cfd^
 ||cqamfaezocuvt.space^
+||cqbkkpnrupdvk.online^
 ||cqbxk55j7pxnl69c2q.cfd^
 ||cqcsvgiryffsf.online^
 ||cqeoqlmikgrwd.online^
@@ -24866,6 +24866,7 @@ browsershots.org#@#.advert_area
 ||cybkit.com^
 ||cyclidebitumed.cyou^
 ||cyclopslicorn.com^
+||cydersrengue.com^
 ||cydmiagrgipxu.space^
 ||cyfrmlahj.com^
 ||cyfyxkqvqfvfm.space^
@@ -30298,6 +30299,7 @@ browsershots.org#@#.advert_area
 ||footwaysumless.qpon^
 ||footweargrewshaped.com^
 ||fopduzolpqdue.space^
+||fophfcatttuvv.site^
 ||foplingstikine.cfd^
 ||foppedsnickgreenuk.cfd^
 ||fopperyrynds.com^
@@ -30495,6 +30497,7 @@ browsershots.org#@#.advert_area
 ||fractionsadly.com^
 ||fracturebroadcastsaw.com^
 ||fracturetriangledisillusion.com^
+||fractusjouncedecyne.cyou^
 ||fraelaputback.com^
 ||fraenumchaine.cyou^
 ||fraesem.qpon^
@@ -32639,6 +32642,7 @@ browsershots.org#@#.advert_area
 ||gwrqslmseajux.site^
 ||gwrsyyrghwnuo.space^
 ||gwtkjjzopcvyt.online^
+||gwufrnrnioheo.site^
 ||gwvdcsktrvzjc.site^
 ||gwvnfgphqirtq.site^
 ||gwxxvkjahqe.com^
@@ -34751,6 +34755,7 @@ browsershots.org#@#.advert_area
 ||iglesiacondue.qpon^
 ||iglinptrmtzff.site^
 ||igloohq.com^
+||iglprhtqpofzb.website^
 ||ignateignatepredominanteatable.com^
 ||ignateignatetame.com^
 ||ignefkiypvogx.site^
@@ -34886,6 +34891,7 @@ browsershots.org#@#.advert_area
 ||ikebanascapose.com^
 ||ikecwekdmbftc.space^
 ||ikevxbvgyaued.site^
+||ikeybkdnswmrl.space^
 ||ikfchkzsqdpmb.online^
 ||ikfe4izuhbyqrw8gi8gcmiut1oi18vj.rest^
 ||ikgkbzkaxdbxn.website^
@@ -40912,6 +40918,7 @@ browsershots.org#@#.advert_area
 ||merosspondee.cfd^
 ||merry-evidence.pro^
 ||merterpazar.com^
+||mervhkjgcjuiw.site^
 ||mescalfalsie.click^
 ||meselryamiga.cfd^
 ||meshedunwived.com^
@@ -41341,6 +41348,7 @@ browsershots.org#@#.advert_area
 ||mkcf-defender.pro^
 ||mkecozxxvaoul.website^
 ||mkefhmdydhnck.site^
+||mkegrnpeaaldz.space^
 ||mkehaniyybtru.online^
 ||mkekzahca.com^
 ||mkelhekragud.in^
@@ -42166,6 +42174,7 @@ browsershots.org#@#.advert_area
 ||mxfuwvrxudpkr.website^
 ||mxgeppnjtbyig.site^
 ||mxgjuoycnxfgn.website^
+||mxhmutemeuuxt.online^
 ||mxhybnnilsini.site^
 ||mxirylhzpkbtw.space^
 ||mxizjfeqmnmzc.site^
@@ -42780,6 +42789,7 @@ browsershots.org#@#.advert_area
 ||ngfhkglghgdjliwgh.online^
 ||nghnbogvkojlk.space^
 ||ngicwqnazmecv.online^
+||ngiiunyvbeedi.website^
 ||ngisnabamsxmp.space^
 ||ngjmbezvfwwmf.website^
 ||ngksmiemlxfik.website^
@@ -44158,6 +44168,7 @@ browsershots.org#@#.advert_area
 ||offspringthisscarcely.com^
 ||ofgbrixdfnebe.site^
 ||ofgfkiot.in^
+||ofgjqsbqpgdpn.online^
 ||ofgxwyvlechxd.site^
 ||ofhkcsf.com^
 ||ofiywatidyhuq.site^
@@ -44379,6 +44390,7 @@ browsershots.org#@#.advert_area
 ||ojwecrhig.com^
 ||ojwkmgtrygxra.space^
 ||ojxdcxgkozqw.com^
+||ojxhwdsgyudlg.site^
 ||ojxtxmaivsavq.site^
 ||ojyktbviwfbqx.site^
 ||ojyneijlxlekv.site^
@@ -45011,6 +45023,7 @@ browsershots.org#@#.advert_area
 ||ot3yic7jc7t81orj.cfd^
 ||otaavlxnmqwyi.online^
 ||otakusphere.online^
+||otalkkcdelhxi.website^
 ||otbuzvqq8fm5.com^
 ||otcgjfkmkwwcu.site^
 ||otcofjacpz.in^
@@ -45930,6 +45943,7 @@ browsershots.org#@#.advert_area
 ||pdtbeniqslrjg.online^
 ||pdtyhplauzdtu.online^
 ||pduerkul.com^
+||pdumoontrmwtd.space^
 ||pdurhalrmokeb.space^
 ||pdvacde.com^
 ||pdwohozrzypdc.site^
@@ -47231,6 +47245,7 @@ browsershots.org#@#.advert_area
 ||prcsybiihhrrv.site^
 ||prdredir.com^
 ||preampsciboney.cyou^
+||prebidpici.com^
 ||precariouscowardgreatly.com^
 ||precautionnoughtsam.com^
 ||precedentblackened.com^
@@ -47944,6 +47959,7 @@ browsershots.org#@#.advert_area
 ||pvvyagnkdzmjc.site^
 ||pvwranjflcsmj.online^
 ||pvyaezptceaba.website^
+||pvybnyzijakfa.site^
 ||pvzesryoifiit.online^
 ||pvzwcgmwulngj.site^
 ||pwaefamkqslht.site^
@@ -49027,6 +49043,7 @@ browsershots.org#@#.advert_area
 ||qzdqta.com^
 ||qzdsycgjsiakb.site^
 ||qzhjpkgifhcfh.space^
+||qziwudvxehuaw.space^
 ||qzizvxzcdvxnd.website^
 ||qzlaudzwcepvq.site^
 ||qzogulnggdfsi.online^
@@ -60657,6 +60674,7 @@ browsershots.org#@#.advert_area
 ||wuytb.com^
 ||wuytl.com^
 ||wuzbhjpvsf.com^
+||wuzzergola.cyou^
 ||wvdkbuoimnxyu.site^
 ||wvdme.com^
 ||wvebuflbbjgae.website^
@@ -62420,6 +62438,7 @@ browsershots.org#@#.advert_area
 ||yoclttsyrgisz.space^
 ||yocwdqigottqk.website^
 ||yodjmbkeiafuf.website^
+||yodledwusopper.cyou^
 ||yodsvexer.cyou^
 ||yoebympnetbjx.site^
 ||yofdrnkskrncy.site^
@@ -65983,6 +66002,7 @@ browsershots.org#@#.advert_area
 ||elegantgrain.info^
 ||erionoxcintene.com^
 ||evergreenwood.info^
+||excellentalto.com^
 ||excellentankle.com^
 ||excellentbadge.pro^
 ||excellentbrass.com^
@@ -80073,6 +80093,7 @@ character.ai##.z-40.max-w-\[970px\]
 howstuffworks.com##.z-999
 culturemap.com,rightwingnews.com##.z-ad
 giphy.com##.z-stickyAd
+interestingengineering.com##.z7MLOa_adContainer
 ign.com,mashable.com,pcmag.com##.zad
 windows101tricks.com##.zanui-container
 primeaudio.org##.zeen-da-wrap
@@ -81381,6 +81402,8 @@ justthenews.com##img[width="798"][height="450"]
 etfexpress.com##img[width="970"][height="250"]
 umod.org##ins[data-revive-id]
 unmineablesbest.com##ins[style^="display:inline-block;width:300px;height:250px;"]
+interestingengineering.com#?#.t-mb-2.t-text-center:has-text(ADVERT)
+interestingengineering.com#?#.t-pt-3.t-gap-2.t-items-center:has-text(Advert)
 everythingrf.com,natureworldnews.com##label
 tellows-au.com,tellows-tr.com,tellows.*##li > .comment-body[style*="min-height: 250px;"]
 cgpress.org##li > div[id^="cgpre-"]
