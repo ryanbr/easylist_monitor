@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612242152
+! Version: 202612242347
 ! Title: EasyPrivacy
-! Last modified: 24 Dec 2026 21:52 UTC
+! Last modified: 24 Dec 2026 23:47 UTC
 ! Expires: 4 days (update frequency)
-! Commit: b09230500588c8400836c0c8768d57d2e5eb9953
+! Commit: eab60a05acb1fa81893576afdadf9bd6428d1131
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -57101,6 +57101,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 @@||datadome.monster.com.first-party-js.datadome.co^$script,domain=monster.com
 @@||dc.services.visualstudio.com/v2/track$xmlhttprequest,domain=aiskillsnavigator.microsoft.com
 @@||dd.auspost.com.au/tags.js$script,~third-party
+@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dekra-akademie.de/resource/*/eCom_FrontendV3/assets/js/gtm.js$~third-party
 @@||delta.com/dlhome/ruxitagentjs$~third-party
 @@||dishtv.in/scripts/adobeAnalytics.js$~third-party
