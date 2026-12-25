@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612250548
+! Version: 202612250757
 ! Title: EasyPrivacy
-! Last modified: 25 Dec 2026 05:48 UTC
+! Last modified: 25 Dec 2026 07:57 UTC
 ! Expires: 4 days (update frequency)
-! Commit: e63080d325958cd3d7619a8ae8690f7c61c7bc19
+! Commit: fb55d49b19c65d89f800338cd72997236138431e
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -3029,7 +3029,6 @@
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
-://dd.*/tags.js
 ://dwh-prod.*/de.npg/
 ://elqtrk.
 ://fallback.*/collector
@@ -10629,6 +10628,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tgknt.com^$third-party
 ||thesmilingpencils.com^$third-party
 ||track.robee.tech^$third-party
+||tracker-ec-force.com^$third-party
 ||trackfeed.com^$third-party
 ||uncn.jp^$third-party
 ||valis-cpx.jp^$third-party
@@ -15881,6 +15881,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||a.sputniknews.com/js/sputnik.js
 ||a.streamed.pk/js/script.js
 ||a.tellonym.me^
+||a.www.walmart.com/analytics
 ||a10.nationalreview.com^
 ||aa.avvo.com^
 ||aa.com/aileron/api/log
@@ -16061,6 +16062,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api-router.kaspersky-labs.com/logger2/metrics/
 ||api-visitor-analytics.intercom.com^
 ||api.audio.com/analytics/event
+||api.browser.lol/*/client/logs
 ||api.channel.io/*/events
 ||api.deepai.org/log_stat
 ||api.doodle.com/data-layer/track
@@ -16625,6 +16627,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||extendoffice.com/analytics.js
 ||extremetech.com/js/ga.js
 ||ezoicanalytics.com/analytics.js
+||ezremove.ai/common/js/ga.js
 ||f.pie.org^
 ||f362.nola.com^
 ||facebook.com/a/bz?
@@ -57103,8 +57106,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 @@||datadoghq-browser-agent.com^$script,domain=bbcgoodfood.com|cdn.spatialbuzz.com|dashboard.getdriven.app|espn.com|goindigo.in|hungryroot.com|usa.experian.com|wirecutterstore.nytimes.com
 @@||datadome.monster.com.first-party-js.datadome.co^$script,domain=monster.com
 @@||dc.services.visualstudio.com/v2/track$xmlhttprequest,domain=aiskillsnavigator.microsoft.com
-@@||dd.auspost.com.au/tags.js$script,~third-party
-@@||dd.blackhawknetwork.com/tags.js$script,domain=kegsteakhouse.cashstar.com
 @@||dekra-akademie.de/resource/*/eCom_FrontendV3/assets/js/gtm.js$~third-party
 @@||delta.com/dlhome/ruxitagentjs$~third-party
 @@||dishtv.in/scripts/adobeAnalytics.js$~third-party
