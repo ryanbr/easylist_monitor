@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612260959
+! Version: 202612261159
 ! Title: EasyPrivacy
-! Last modified: 26 Dec 2026 09:59 UTC
+! Last modified: 26 Dec 2026 11:59 UTC
 ! Expires: 4 days (update frequency)
-! Commit: d46a5a64633f173e5767bb525501bbfdd5ea1dbd
+! Commit: 446c629fe10c1a43e74b02175b353902b68fc01d
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -6902,6 +6902,7 @@ omni.soundestlink.com$image
 ||agonyshark.com^
 ||agreeablearch.com^
 ||agreeabletouch.com^
+||ahaphim.com^
 ||aheadday.com^
 ||aheadgrow.com^
 ||ahousewaits.com^
@@ -6973,6 +6974,7 @@ omni.soundestlink.com$image
 ||aspiringapples.com^
 ||aspiringattempt.com^
 ||aspiringtoy.com^
+||assistingauto.com^
 ||assuredroute.com^
 ||astonishingfood.com^
 ||astralhustle.com^
@@ -7035,6 +7037,7 @@ omni.soundestlink.com$image
 ||basketballbelieve.com^
 ||baskettexture.com^
 ||bastingart.com^
+||bathchannel.com
 ||battleburst.com^
 ||battlekite.com^
 ||bawdybalance.com^
@@ -56411,6 +56414,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||muragon.com/js/normal/gtag-event.js
 ||mwed.jp/assets/packs/js/measurements/
 ||mxmkitchen.com/in/pcl/track.php
+||nasubi-no-oniwa.com/daitai/measure.js
 ||netkeiba.com/img.dir//ndtracker/
 ||next.rikunabi.com/api/logRecommendRealtimeI2AV2
 ||nhk.or.jp/mpulse/boomerang/
