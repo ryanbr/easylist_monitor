@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612261552
+! Version: 202612261750
 ! Title: EasyPrivacy
-! Last modified: 26 Dec 2026 15:52 UTC
+! Last modified: 26 Dec 2026 17:50 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 95242afbdc0f6a04ff90a538901c9f4c1b2fae91
+! Commit: de7a8b467ad7d9b370159c9e7272d0cb1b0c4995
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8119,6 +8119,7 @@ omni.soundestlink.com$image
 ||hypnoticwound.com^
 ||hystericalcloth.com^
 ||hystericalfinger.com^
+||icebinder.com^
 ||icywinter.com^
 ||ideamornings.com^
 ||idlecollect.com^
@@ -8247,6 +8248,7 @@ omni.soundestlink.com$image
 ||landwestern.com^
 ||largebrass.com^
 ||largetony.com^
+||lashparlor.com^
 ||lastanonymous.com^
 ||lasttaco.com^
 ||laughcloth.com^
