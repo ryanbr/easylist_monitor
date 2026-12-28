@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612281547
+! Version: 202612281748
 ! Title: EasyPrivacy
-! Last modified: 28 Dec 2026 15:47 UTC
+! Last modified: 28 Dec 2026 17:48 UTC
 ! Expires: 4 days (update frequency)
-! Commit: dbf8efcd8ae428046c4119df592f0fad322892ef
+! Commit: 58443f0fc31388e1b818130a8b5251dafa6b5564
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8749,6 +8749,7 @@ omni.soundestlink.com$image
 ||pluckypocket.com^
 ||pluckyzone.com^
 ||pluggedlabs.com^
+||pluginsforyou.com^
 ||pluxpdzouwubj.space^
 ||pocketfaucet.com^
 ||podname.com^
@@ -9453,6 +9454,7 @@ omni.soundestlink.com$image
 ||supportwaves.com^
 ||surfacesmedia.com^
 ||surfform.com^
+||surfingfor.com^
 ||surftogether.net^
 ||sushivolant.com^
 ||sustaindenim.com^
