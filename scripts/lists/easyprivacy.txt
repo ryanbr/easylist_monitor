@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612291749
+! Version: 202612291952
 ! Title: EasyPrivacy
-! Last modified: 29 Dec 2026 17:49 UTC
+! Last modified: 29 Dec 2026 19:52 UTC
 ! Expires: 4 days (update frequency)
-! Commit: b7e966be496d68ab20ebed5cdccb951e364305e3
+! Commit: 461e78dd55e7c172211ab0db1813845b2bb1cb8e
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8410,6 +8410,7 @@ omni.soundestlink.com$image
 ||masseurexpress.com^
 ||massivemark.com^
 ||masterenter.com^
+||matelike.com^
 ||materialisticmoon.com^
 ||materialmilk.com^
 ||materialparcel.com^
@@ -9162,6 +9163,7 @@ omni.soundestlink.com$image
 ||shirtsidewalk.com^
 ||shiveringspot.com^
 ||shiverscissors.com^
+||shoalgames.com^
 ||shockinggrass.com^
 ||shockingship.com^
 ||shoeboxclubhouse.com^
@@ -9600,6 +9602,7 @@ omni.soundestlink.com$image
 ||toolcapital.com^
 ||toolforthought.com^
 ||topcrazypress.com^
+||topfishingadvice.com^
 ||topicalcartel.com^
 ||topicjungle.com^
 ||topicspin.com^
