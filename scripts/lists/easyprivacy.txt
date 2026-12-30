@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612300149
+! Version: 202612300347
 ! Title: EasyPrivacy
-! Last modified: 30 Dec 2026 01:49 UTC
+! Last modified: 30 Dec 2026 03:47 UTC
 ! Expires: 4 days (update frequency)
-! Commit: ff0805d43a411f59098bbb09c0f2d6227314a67c
+! Commit: 471d353f4ebb8ed415398877127ba64f78212934
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -1345,6 +1345,7 @@
 /indextools.js
 /ingest/array/*/config.js
 /ingest/e/*$~third-party,xmlhttprequest
+/ingest/event?
 /ingest/i/v0/*
 /init?*&fallbackUserId=
 /inline-pixel.js
