@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612301954
+! Version: 202612302157
 ! Title: EasyPrivacy
-! Last modified: 30 Dec 2026 19:54 UTC
+! Last modified: 30 Dec 2026 21:57 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 7231e015e6f440e02393ddb473e6eed4ddaff2cf
+! Commit: ac91c81defb87dc64f63afcd8df75149a124f0f2
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -9586,6 +9586,7 @@ omni.soundestlink.com$image
 ||thriftyguru.com^
 ||thrillasoft.com^
 ||thrivingmarketplace.com^
+||thrownstone.net^
 ||ticketaunt.com^
 ||ticketjolly.com^
 ||ticketsrise.com^
