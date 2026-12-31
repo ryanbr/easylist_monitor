@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612311758
+! Version: 202612311958
 ! Title: EasyPrivacy
-! Last modified: 31 Dec 2026 17:58 UTC
+! Last modified: 31 Dec 2026 19:58 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 125fdae3a87e9b7de184a101bd6ddff0d6bafd62
+! Commit: 764bd525b733b23d0a82227307faeeb33288d1aa
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7451,6 +7451,7 @@ omni.soundestlink.com$image
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
+||coursecolors.com^
 ||coverlayer.com^
 ||cowbelltime.com^
 ||cowboyskid.com^
@@ -7924,6 +7925,7 @@ omni.soundestlink.com$image
 ||friendlylook.com^
 ||friskyfever.com^
 ||frogator.com^
+||fromscratchmag.com^
 ||fronttoad.com^
 ||frozekitchen.com^
 ||frugalfiestas.com^
@@ -9254,6 +9256,7 @@ omni.soundestlink.com$image
 ||slopesoap.com^
 ||smallershops.com^
 ||smartbuildnow.com^
+||smartlifecafe.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -9769,6 +9772,7 @@ omni.soundestlink.com$image
 ||viowrel.com^
 ||viralfoodie.net^
 ||virtualvincent.com^
+||visitthefix.com^
 ||vistacool.net^
 ||visualcommservices.com^
 ||vividcache.com^
