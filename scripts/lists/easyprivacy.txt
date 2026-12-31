@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612311552
+! Version: 202612311758
 ! Title: EasyPrivacy
-! Last modified: 31 Dec 2026 15:52 UTC
+! Last modified: 31 Dec 2026 17:58 UTC
 ! Expires: 4 days (update frequency)
-! Commit: c6c0bcf30fd0689022b5b4d1ff516ed92d872381
+! Commit: 125fdae3a87e9b7de184a101bd6ddff0d6bafd62
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7906,6 +7906,7 @@ omni.soundestlink.com$image
 ||fourlevelsgame.com^
 ||fourpawsahead.com^
 ||foxlagoon.com^
+||foxstacks.net^
 ||frailfruit.com^
 ||framebanana.com^
 ||franksfloral.com^
@@ -7983,6 +7984,7 @@ omni.soundestlink.com$image
 ||gistbecause.com^
 ||gitcrumbs.com^
 ||givevacation.com^
+||gladiatordab.com^
 ||gladysway.com^
 ||glamhawk.com^
 ||glasscoyote.com^
@@ -8258,6 +8260,7 @@ omni.soundestlink.com$image
 ||kartbarriersystem.com^
 ||keenquill.com^
 ||kernellife.com^
+||keyclubs.com^
 ||keymono.net^
 ||kidpowers.com^
 ||kidrobotgames.com^
@@ -9042,6 +9045,7 @@ omni.soundestlink.com$image
 ||rubymoonwinery.com^
 ||rubyswinehouse.com^
 ||ruralrobin.com^
+||rushkit.net^
 ||rusticfrench.com^
 ||rusticprice.com^
 ||ruthlessdegree.com^
