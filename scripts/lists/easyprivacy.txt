@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701010954
+! Version: 202701011159
 ! Title: EasyPrivacy
-! Last modified: 01 Jan 2027 09:54 UTC
+! Last modified: 01 Jan 2027 11:59 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 3b5d5885e38d3be4678fcac95ba62c9a5b12510b
+! Commit: 5057fca1193b958f66a805bcbb38321eeb92b16d
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7116,6 +7116,7 @@ omni.soundestlink.com$image
 ||billtable.com^
 ||binarycrest.com^
 ||binarykite.com^
+||binaryshine.com^
 ||binspiredtees.com^
 ||biocatalysts.net^
 ||biologylog.com^
@@ -7246,6 +7247,7 @@ omni.soundestlink.com$image
 ||calmstudent.com^
 ||calvarycards.com^
 ||calypsocapsule.com^
+||camelean.com^
 ||camelsfestival.com^
 ||camelspark.com^
 ||campcounselor.net^
