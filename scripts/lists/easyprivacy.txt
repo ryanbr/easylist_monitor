@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701010359
+! Version: 202701010543
 ! Title: EasyPrivacy
-! Last modified: 01 Jan 2027 03:59 UTC
+! Last modified: 01 Jan 2027 05:43 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 51a4eabbe284d54c5d8d55694034a88bda9e8335
+! Commit: ae8b7effcfd8f8145b317ae0ba26adb0ccda8e2d
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8083,6 +8083,7 @@ omni.soundestlink.com$image
 ||harborcub.com^
 ||hardsixhockey.net^
 ||harmonywing.com^
+||haverooms.com^
 ||hayweb.net^
 ||hazmatworkshop.com^
 ||headbandeau.com^
