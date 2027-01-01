@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701011747
+! Version: 202701011949
 ! Title: EasyPrivacy
-! Last modified: 01 Jan 2027 17:47 UTC
+! Last modified: 01 Jan 2027 19:49 UTC
 ! Expires: 4 days (update frequency)
-! Commit: a8498cda4491145f0cb4c4e16e092c2210ed1f59
+! Commit: 9f1ace8b7aabade9be641ff3fb17a6507627cecd
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7367,6 +7367,7 @@ omni.soundestlink.com$image
 ||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
+||clustershy.com^
 ||clutchcourses.com^
 ||coachingalerts.com^
 ||coachingprep.com^
@@ -7767,6 +7768,7 @@ omni.soundestlink.com$image
 ||fabulousbooking.com^
 ||facilitatebreakfast.com^
 ||fadedsnow.com^
+||faileveryday.com^
 ||fairfeeling.com^
 ||fairiesbranch.com^
 ||fairygaze.com^
