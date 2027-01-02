@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701012147
+! Version: 202701012359
 ! Title: EasyPrivacy
-! Last modified: 01 Jan 2027 21:47 UTC
+! Last modified: 01 Jan 2027 23:59 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 8a71bcf46bfe50710fe69feae24e0daff5aeb19d
+! Commit: 685d9eaeb30bbaf2d5f199467461b15735549342
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7972,6 +7972,7 @@ omni.soundestlink.com$image
 ||gaslessgrapes.com^
 ||gaudyairplane.com^
 ||gearbubbles.com^
+||gearhero.net^
 ||geckohost.net^
 ||geekactive.com^
 ||geekbackyard.com^
@@ -9272,6 +9273,7 @@ omni.soundestlink.com$image
 ||smallershops.com^
 ||smartbuildnow.com^
 ||smartlifecafe.com^
+||smashingants.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -13149,6 +13151,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||paypalobjects.com^*/pixel.gif
 ||pbd.yahoo.com/data/analytics
 ||pbjs-stream.bydata.com^
+||pbjs.mobkoi.com/pixeliframe?
 ||pbs.yahoo.com/setuid
 ||pc161021.com/scripts/noui/eventlogger.js
 ||pc161021.com/scripts/noui/StatProvider.js
