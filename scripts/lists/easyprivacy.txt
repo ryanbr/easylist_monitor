@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701020749
+! Version: 202701020939
 ! Title: EasyPrivacy
-! Last modified: 02 Jan 2027 07:49 UTC
+! Last modified: 02 Jan 2027 09:39 UTC
 ! Expires: 4 days (update frequency)
-! Commit: b537706b3acb078777049151dddac609984df9d1
+! Commit: 4d1cebeacea68fd88c219a49978c59d186c57adb
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8892,6 +8892,7 @@ omni.soundestlink.com$image
 ||purposepipe.com^
 ||pursuitwomen.com^
 ||pyramidarts.net^
+||pythonedge.com^
 ||q20jqurls0y7gk8.info^
 ||quadquality.com^
 ||quantifygolf.com^
